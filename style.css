@@ -1,0 +1,68 @@
+/* ===== Thème vert Excel ===== */
+:root {
+    --excel-vert: #217346;
+    --excel-fonce: #134a2b;
+    --excel-clair: #c6efce;
+    --excel-accent: #5fd38d;
+  }
+  
+  body {
+    background: linear-gradient(160deg, #0d3b22, var(--excel-vert) 60%, #134a2b);
+  }
+  
+  .voeux,
+  .titre h1,
+  .jours-semaine {
+    color: var(--excel-clair);
+    text-shadow: 0 0 18px rgba(95, 211, 141, 0.6);
+  }
+  
+  .annee {
+    text-shadow: 0 0 30px var(--excel-accent), 0 0 60px var(--excel-vert);
+  }
+  
+  #btn-ouvrir {
+    color: var(--excel-fonce);
+    background: var(--excel-clair);
+    box-shadow: 0 0 20px rgba(95, 211, 141, 0.6);
+  }
+  
+  #btn-ouvrir:hover {
+    box-shadow: 0 0 35px var(--excel-accent);
+  }
+  
+  #calendrier {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--excel-accent);
+  }
+  
+  .entete button:hover {
+    background: var(--excel-clair);
+    color: var(--excel-fonce);
+  }
+  
+  /* Cases façon cellules Excel */
+  .jour {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(198, 239, 206, 0.35);
+    border-radius: 4px;
+  }
+  
+  .jour:hover {
+    background: rgba(198, 239, 206, 0.3);
+  }
+  
+  .jour.weekend {
+    color: #ffd966;
+  }
+  
+  .jour.ferie {
+    background: rgba(198, 239, 206, 0.3);
+    border: 1px solid var(--excel-accent);
+  }
+  
+  .jour.aujourdhui {
+    background: var(--excel-clair);
+    color: var(--excel-fonce);
+    box-shadow: 0 0 18px var(--excel-accent);
+  }
